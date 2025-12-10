@@ -1,0 +1,17 @@
+package com.logicalstatements.loops;
+
+public class TestLPDemo11 {
+
+	public static void main(String[] args) {
+		System.out.println("main method started ");
+
+		for (int i = 0; i <= 10; i++) {
+			System.out.print(i + " ");
+			if (i == 5) {
+				break;
+			}
+		}
+		System.out.println();
+		System.out.println("main method ended ");
+	}
+}
